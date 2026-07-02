@@ -12,8 +12,12 @@ html {
 body {
     padding: 10px;
     background-color:whitesmoke;
+    background-image: url("images/background\ image.jpg" );
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
-h1,h2,h3 {
+h1,h2 {
     font-family: Poppins, sans-serif;
     color:olive;
 }
@@ -69,4 +73,21 @@ h1 {
 .text-container {
     margin: .35px 0 15px 0;
     font-size: 1.25rem;
+}
+
+section {
+    padding: min(20px, 30%);
+    background-color:rgb(198, 226, 235);
+    text-align: left;
+}
+
+ul {
+    list-style: disc;
+    list-align: left;
+    padding: 10px
+}
+
+p {
+    font-size: 1rem;
+    text-align: justify; 
 }
